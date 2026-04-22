@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Кот с открытыми глазами">
+  <defs>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#6a4330" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="fur" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde0b8"/>
+      <stop offset="58%" stop-color="#f7c98d"/>
+      <stop offset="100%" stop-color="#e8b57b"/>
+    </linearGradient>
+    <linearGradient id="furSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff1d2"/>
+      <stop offset="100%" stop-color="#f5d4a7"/>
+    </linearGradient>
+    <linearGradient id="cheek" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd4ce"/>
+      <stop offset="100%" stop-color="#ffb8c0"/>
+    </linearGradient>
+  </defs>
+
+  <g filter="url(#shadow)" stroke="#533020" stroke-linecap="round" stroke-linejoin="round" stroke-width="8">
+    <ellipse cx="300" cy="360" rx="158" ry="120" fill="url(#fur)"/>
+    <ellipse cx="301" cy="376" rx="106" ry="70" fill="url(#furSoft)" opacity="0.72" stroke="none"/>
+    <circle cx="300" cy="226" r="110" fill="url(#fur)"/>
+    <polygon points="226,152 180,96 218,120 240,156" fill="url(#fur)"/>
+    <polygon points="374,152 420,96 382,120 360,156" fill="url(#fur)"/>
+    <polygon points="206,138 184,108 210,126" fill="#f3b9a5" stroke="none"/>
+    <polygon points="394,138 416,108 390,126" fill="#f3b9a5" stroke="none"/>
+    <path d="M418 366c48 20 76 56 84 96" fill="none"/>
+    <path d="M418 366c30 4 42 24 52 44" fill="none"/>
+    <ellipse cx="232" cy="360" rx="28" ry="22" fill="url(#furSoft)"/>
+    <ellipse cx="368" cy="360" rx="28" ry="22" fill="url(#furSoft)"/>
+    <ellipse cx="232" cy="360" rx="28" ry="22" fill="none"/>
+    <ellipse cx="368" cy="360" rx="28" ry="22" fill="none"/>
+    <ellipse cx="252" cy="280" rx="16" ry="13" fill="url(#cheek)" stroke="none"/>
+    <ellipse cx="348" cy="280" rx="16" ry="13" fill="url(#cheek)" stroke="none"/>
+    <path d="M238 296c18-10 34-10 52 0" fill="none"/>
+    <path d="M310 296c18-10 34-10 52 0" fill="none"/>
+    <path d="M286 250c10 10 18 10 28 0" fill="none"/>
+    <ellipse cx="248" cy="214" rx="18" ry="22" fill="#fff8ea" stroke="#533020" stroke-width="7"/>
+    <ellipse cx="352" cy="214" rx="18" ry="22" fill="#fff8ea" stroke="#533020" stroke-width="7"/>
+    <circle cx="252" cy="220" r="8" fill="#5b3828"/>
+    <circle cx="348" cy="220" r="8" fill="#5b3828"/>
+    <circle cx="246" cy="214" r="3.5" fill="#fff"/>
+    <circle cx="342" cy="214" r="3.5" fill="#fff"/>
+    <path d="M288 260c18 16 34 16 50 0" stroke="#533020" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M258 270c11 8 20 8 31 0" stroke="#ff9ca7" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M342 270c11 8 20 8 31 0" stroke="#ff9ca7" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M194 228c-26 8-40 18-54 28" fill="none"/>
+    <path d="M406 228c26 8 40 18 54 28" fill="none"/>
+    <path d="M188 250c-22 0-36 8-50 18" fill="none"/>
+    <path d="M412 250c22 0 36 8 50 18" fill="none"/>
+    <path d="M154 432c42 10 84 12 118 0" fill="none"/>
+    <path d="M328 432c42 10 84 12 118 0" fill="none"/>
+    <path d="M292 428c8 10 16 12 24 0" fill="none"/>
+  </g>
+</svg>

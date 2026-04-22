@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Барс: не глади, когда он смотрит</title>
+    <meta
+      name="description"
+      content="Темная милая стелс-игра: гладь Барса, пока он спит, и мгновенно отпускай, когда он открывает глаза."
+    />
+    <link rel="preload" as="image" href="images/closed.png" />
+    <link rel="preload" as="image" href="images/open.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true">
+      <span class="blob blob--one"></span>
+      <span class="blob blob--two"></span>
+      <span class="blob blob--three"></span>
+      <span class="grain"></span>
+    </div>
+
+    <main class="shell">
+      <header class="hud">
+        <div class="brand">
+          <p class="eyebrow">ночной протокол</p>
+          <h1>Гладь Барса только пока он не смотрит</h1>
+          <p class="subtitle">
+            Пока Барс спит, собирай мур-энергию. Как только глазки открылись,
+            сразу отпускай. Он милый, но запоминает нарушения.
+          </p>
+        </div>
+
+        <div class="hud__right">
+          <div class="chip">
+            <span class="chip__label">Очки</span>
+            <strong class="chip__value" data-score>0</strong>
+          </div>
+          <div class="chip">
+            <span class="chip__label">Серия</span>
+            <strong class="chip__value" data-streak>0</strong>
+          </div>
+          <button class="chip chip--button" type="button" data-sound aria-pressed="false">
+            Звук: вкл
+          </button>
+        </div>
+      </header>
+
+      <section class="game-card">
+        <div class="topbar">
+          <div class="topbar__copy">
+            <span class="topbar__title">Тихий час</span>
+            <span class="topbar__hint">Барс спит. Перед активацией дождись предупреждения.</span>
+          </div>
+          <div class="lives" aria-label="Жизни">
+            <span class="heart" data-heart></span>
+            <span class="heart" data-heart></span>
+            <span class="heart" data-heart></span>
+          </div>
+        </div>
+
+        <div class="stage-frame">
+          <div class="stage" data-stage>
+            <div class="stage__shine" aria-hidden="true"></div>
+            <div class="stage__moon" aria-hidden="true"></div>
+            <div class="pillow" aria-hidden="true"></div>
+            <div class="sleep-warning" data-sleep-warning>
+              <span class="sleep-warning__icon" aria-hidden="true">!</span>
+              <div class="sleep-warning__copy">
+                <strong>Перед активацией</strong>
+                <span>Барс спит. Гладить можно только пока он не смотрит.</span>
+              </div>
+            </div>
+            <button
+              class="cat-area"
+              type="button"
+              data-cat-button
+              aria-label="Гладить Барса"
+            >
+              <img
+                class="cat-art"
+                data-cat-art
+                src="images/sleep"
+                alt="Спящий Барс"
+                draggable="false"
+              />
+            </button>
+
+            <div class="whisper" data-whisper>Барс спит. Тише, тише...</div>
+            <div class="fx" data-fx aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="footer-panel">
+          <div class="meter">
+            <div class="meter__track">
+              <span class="meter__fill" data-progress></span>
+            </div>
+          </div>
+
+          <div class="instructions">
+            <span>Гладь, пока он спит.</span>
+            <span>Как только открыл глаза, немедленно отпускай.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="overlay overlay--hidden" data-overlay aria-hidden="true">
+      <div class="overlay__card">
+        <p class="overlay__eyebrow" data-end-title>Сеанс завершен</p>
+        <h2 data-end-heading>Барс победил</h2>
+        <p data-end-copy>Нажми кнопку ниже и попробуй снова.</p>
+        <button class="cta" type="button" data-restart>Играть еще</button>
+      </div>
+    </div>
+
+    <p class="sr-only" aria-live="polite" data-live></p>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
